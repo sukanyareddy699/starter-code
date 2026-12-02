@@ -48,20 +48,107 @@
         <a href="#" class="btn">Skapa Konto</a>
       </div>
     </header>
-    <section class="hero">
-      <div class="hero-text">
-        <p>Upptäck. Upplev. Minns.</p>
-        <h1>Hitta lokala evenemang du kommer älska</h1>
-        <p>
-          Från konserter och marknader till workshops och familjeaktiviteter.
-          Upptäck vad som händer nära dig.
-        </p>
-        <div class="hero-buttons">
-          <a href="#" class="btn-primary">Utforska evenemang</a>
-          <a href="#" class="btn-secondary"> Se helgens tips </a>
+
+    <main>
+      <section class="hero">
+        <div class="hero-text">
+          <p>Upptäck. Upplev. Minns.</p>
+          <h1>Hitta lokala evenemang du kommer älska</h1>
+          <p>
+            Från konserter och marknader till workshops och familjeaktiviteter.
+            Upptäck vad som händer nära dig.
+          </p>
+          <div class="hero-buttons">
+            <a href="#" class="btn-primary">Utforska evenemang</a>
+            <a href="#" class="btn-secondary"> Se helgens tips </a>
+          </div>
         </div>
-      </div>
-      <div class="hero-images"></div>
-    </section>
+        <div class="hero-images"></div>
+      </section>
+
+      <section class="filter">
+        <h2>Hitta rätt evenemang</h2>
+        <div class="filter-row">
+          <div class="field">
+            <label for="search">Sökord</label>
+            <input id="search" type="text" placeholder="Sök event" />
+          </div>
+
+          <div class="field">
+            <label for="cat">Kategori</label>
+            <select id="cat">
+              <option>Alla Kategorier</option>
+              <option>Konsert</option>
+              <option>Marknad</option>
+              <option>Workshop</option>
+              <option>Familj</option>
+              <option>Sport / Hälsa</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="date">Datum</label>
+            <input id="date" type="date" />
+          </div>
+          <a href="#" class="btn-primary">Sök evenemang</a>
+        </div>
+      </section>
+
+      <section class="events">
+        <h2>Kommande evenemang</h2>
+        <div class="grid">
+          <article class="card">
+            <!--card1-->
+            <img
+              src="https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?w=600"
+              alt="Konsert"
+            />
+            <div class="card-body">
+              <span class="badge">Konsert</span>
+              <h3>Sommarkonsert med Aurora</h3>
+              <p>2026-07-15 • Stockholm</p>
+              <p class="price">450 kr</p>
+              <a href="#" class="btn-primary">Läs mer</a>
+            </div>
+          </article>
+          <article class="card">
+            <!--card2-->
+            <img
+              src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=600"
+              alt="market"
+            />
+            <div class="card-body">
+              <span class="badge">Marknad</span>
+              <h3>Loppmarknad i Gamla Stan</h3>
+              <p>2026-07-20 • Gamla Stan</p>
+              <p class="price">Gratis</p>
+              <a href="#" class="btn-primary">Läs mer</a>
+            </div>
+          </article>
+          <article class="card">
+            <!--card3-->
+            <img
+              src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?w=600"
+              alt="Keramik"
+            />
+            <div class="card-body">
+              <span class="badge">Workshop</span>
+              <h3>Keramikworkshop för nybörjare</h3>
+              <p>2026-07-25 • Södermalm</p>
+              <p class="price">350 kr</p>
+              <a href="#" class="btn-primary">Läs mer</a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 Evenemangsguiden Stockholm</p>
+      <nav>
+        <a href="#">Om oss</a>
+        <a href="#">Kontakt</a>
+        <a href="#">Integritet</a>
+      </nav>
+    </footer>
   </body>
 </html>
