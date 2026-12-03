@@ -42,7 +42,7 @@
         </ul>
       </nav>
       <div class="actions">
-        <a href="#" class="search">
+        <a href="#" class="search" aria-label="Sök">
           <span class="material-symbols-outlined">search</span>
         </a>
         <a href="#" class="btn">Skapa Konto</a>
@@ -63,7 +63,23 @@
             <a href="#" class="btn-secondary"> Se helgens tips </a>
           </div>
         </div>
-        <div class="hero-images"></div>
+
+        <div class="hero-images">
+          <img
+            src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=600&q=80"
+            alt="Konsert med ljusstrålar och publik"
+          />
+          <div class="hero-stack">
+            <img
+              src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?w=400&q=80"
+              alt="Gata på kvällen med ljus"
+            />
+            <img
+              src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=400&q=80"
+              alt="Kamera på bord"
+            />
+          </div>
+        </div>
       </section>
 
       <section class="filter">
@@ -94,61 +110,225 @@
       </section>
 
       <section class="events">
-        <h2>Kommande evenemang</h2>
+        <div class="card-head">
+          <h2>Populära evenemang</h2>
+          <a href="#">se alla evenemang →</a>
+        </div>
+
         <div class="grid">
+          <!--card1-->
           <article class="card">
-            <!--card1-->
-            <img
-              src="https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?w=600"
-              alt="Konsert"
-            />
+            <div class="card-img">
+              <img
+                src="https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?w=600"
+                alt="Konsert"
+              />
+              <button class="heart" aria-label="Spara evenemang">
+                <span class="material-symbols-outlined">favorite</span>
+              </button>
+            </div>
             <div class="card-body">
               <span class="badge">Konsert</span>
               <h3>Sommarkonsert med Aurora</h3>
               <p>2026-07-15 • Stockholm</p>
               <p class="price">450 kr</p>
-              <a href="#" class="btn-primary">Läs mer</a>
             </div>
           </article>
+          <!--card2-->
           <article class="card">
-            <!--card2-->
-            <img
-              src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=600"
-              alt="market"
-            />
+            <div class="card-img">
+              <img
+                src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=600"
+                alt="Marknad"
+              />
+              <button class="heart" aria-label="Spara evenemang">
+                <span class="material-symbols-outlined">favorite</span>
+              </button>
+            </div>
+
             <div class="card-body">
               <span class="badge">Marknad</span>
               <h3>Loppmarknad i Gamla Stan</h3>
               <p>2026-07-20 • Gamla Stan</p>
               <p class="price">Gratis</p>
-              <a href="#" class="btn-primary">Läs mer</a>
             </div>
           </article>
+          <!--card3-->
           <article class="card">
-            <!--card3-->
-            <img
-              src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?w=600"
-              alt="Keramik"
-            />
+            <div class="card-img">
+              <img
+                src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?w=600"
+                alt="Keramik"
+              />
+              <button class="heart" aria-label="Spara evenemang">
+                <span class="material-symbols-outlined">favorite</span>
+              </button>
+            </div>
             <div class="card-body">
               <span class="badge">Workshop</span>
               <h3>Keramikworkshop för nybörjare</h3>
               <p>2026-07-25 • Södermalm</p>
               <p class="price">350 kr</p>
-              <a href="#" class="btn-primary">Läs mer</a>
+            </div>
+          </article>
+          <!--card4-->
+          <article class="card">
+            <div class="card-img">
+              <img
+                src="https://images.unsplash.com/photo-1472162072942-cd5147eb3902?w=600"
+                alt="Barnteater"
+              />
+              <button class="heart" aria-label="Spara evenemang">
+                <span class="material-symbols-outlined">favorite</span>
+              </button>
+            </div>
+            <div class="card-body">
+              <span class="badge">Familj</span>
+              <h3>Barnteater i parken</h3>
+              <p>2026-07-27 • Malmö</p>
+              <p class="price">120 kr</p>
+            </div>
+          </article>
+          <!--card5-->
+          <article class="card">
+            <div class="card-img">
+              <img
+                src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?w=600"
+                alt="Löpning"
+              />
+              <button class="heart" aria-label="Spara evenemang">
+                <span class="material-symbols-outlined">favorite</span>
+              </button>
+            </div>
+            <div class="card-body">
+              <span class="badge">Sport</span>
+              <h3>Morgonlöpning vid vattnet</h3>
+              <p>2026-07-28 • Stockholm</p>
+              <p class="price">Gratis</p>
+            </div>
+          </article>
+          <!--card6-->
+          <article class="card">
+            <div class="card-img">
+              <img
+                src="https://images.unsplash.com/photo-1511192336575-5a79af67a629?w=600"
+                alt="Jazz"
+              />
+              <button class="heart" aria-label="Spara evenemang">
+                <span class="material-symbols-outlined">favorite</span>
+              </button>
+            </div>
+            <div class="card-body">
+              <span class="badge">Konsert</span>
+              <h3>Jazzkväll med piano</h3>
+              <p>2026-07-30 • Göteborg</p>
+              <p class="price">300 kr</p>
             </div>
           </article>
         </div>
       </section>
+
+      <section class="events-features">
+        <div class="feature">
+          <span class="feature-icon"
+            ><span class="material-symbols-outlined"
+              >confirmation_number</span
+            ></span
+          >
+          <div>
+            <h3>Gratis & prisvärt</h3>
+            <p>
+              Hitta massor av evenemang som är gratis eller snälla mot
+              plånboken.
+            </p>
+          </div>
+        </div>
+
+        <div class="feature">
+          <span class="feature-icon"
+            ><span class="material-symbols-outlined">group</span></span
+          >
+          <div>
+            <h3>För alla åldrar</h3>
+            <p>
+              Aktiviteter för både stora och små - hitta något som passar hela
+              familjen.
+            </p>
+          </div>
+        </div>
+
+        <div class="feature">
+          <span class="feature-icon"
+            ><span class="material-symbols-outlined">location_on</span></span
+          >
+          <div>
+            <h3>Nära dig</h3>
+            <p>Upptäck evenemang i ditt område och stöd lokala arrangörer.</p>
+          </div>
+        </div>
+      </section>
     </main>
 
-    <footer>
+    <footer class="big-footer">
+      <div class="footer-col logo-col">
+        <h2>
+          <span class="material-symbols-outlined">auto_awesome</span> Evently
+        </h2>
+        <p>
+          Evently samlar lokala evenemang så att du enkelt kan upptäcka, planera
+          och dela upplevelser som berikar din vardag.
+        </p>
+        <div class="social">
+          <a href="#" aria-label="Instagram">
+            <span class="material-symbols-outlined">photo_camera</span>
+          </a>
+          <a href="#" aria-label="Facebook">
+            <span class="material-symbols-outlined">thumb_up</span>
+          </a>
+          <a href="#" aria-label="Chatta med oss">
+            <span class="material-symbols-outlined">chat</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h3>UTFORSKA</h3>
+        <ul>
+          <li><a href="#">Alla evenemang</a></li>
+          <li><a href="#">Kategorier</a></li>
+          <li><a href="#">Helgens tips</a></li>
+          <li><a href="#">Populära</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Om Evently</h3>
+        <ul>
+          <li><a href="#">Om oss</a></li>
+          <li><a href="#">För arrangörer</a></li>
+          <li><a href="#">Vanliga frågor</a></li>
+          <li><a href="#">Nyheter</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>KONTAKT</h3>
+        <ul>
+          <li><a href="#">info@evently.se</a></li>
+          <li><a href="#">031-123 45 67</a></li>
+          <li><a href="#">Stora Badhusgatan 18</a></li>
+          <li><a href="#">411 21 Göteborg</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <div class="copyright">
       <p>© 2026 Evenemangsguiden Stockholm</p>
       <nav>
         <a href="#">Om oss</a>
         <a href="#">Kontakt</a>
         <a href="#">Integritet</a>
       </nav>
-    </footer>
+    </div>
   </body>
 </html>
